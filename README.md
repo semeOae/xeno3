@@ -1,6 +1,6 @@
 ![logos](https://image.ibb.co/m8S9ew/react_redux_sass.jpg)
 
-# React, Redux & Sass Starter
+# cool_webpages
 A simple and quick way to get you going with developing React applications with Redux and Sass.
 
 Comes with pre-configured Webpack for bundling your application to help save time in setting up your project. Keeps CSS out of JavaScript to maintain separation of concerns. Redux takes care of State Management. If you are looking for _CSS-in-JS_ approach, this starter pack is not for you.
@@ -18,7 +18,7 @@ All the required code (JS + Sass) goes inside the ```src``` folder. Webpack will
 ### Get started!
 ```
 git clone
-cd React-Redux-Sass-Starter
+cd cool_webpages
 npm i
 ```
 
